@@ -1,0 +1,1 @@
+//criar um programa para exibir : se a nota for maior que 9 "excelente" se a nota estiver entre 8 e 7 "Otimo" se a nota estiver entre 6 e 5 "bom" se a nota estiver entre 4 e 2 "regular" se a nota for menor que 1 "ruim"

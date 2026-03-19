@@ -1,0 +1,1 @@
+//criar um progama para verificar se uma pessoa tem menos de 12 anos é "Criança", se tem entre 13 e 17 é "Adolescente", se tem entre 18 e 59 é "Adulto" e se tem mais de 18 é "Adulto" 

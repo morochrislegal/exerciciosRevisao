@@ -1,0 +1,1 @@
+//criar um programa para verificar se um a temperatura quando menor que 15 é frio, quando entre 16 e 25 é agradavel e quando maior que 26 é quente.
